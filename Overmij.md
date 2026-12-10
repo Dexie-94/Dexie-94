@@ -29,7 +29,7 @@ nodig over de games en die moeten ervoor zorgen dat je aandacht ernaar getrokken
 ** MBO diploma's
 - sport en bewegingsleider
 - sportcoach en sporttrainer
-- 
+  
 ** school cursussen of certificaten
 -Beheer Linux client/server keuzedeel
 
