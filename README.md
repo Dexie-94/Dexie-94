@@ -39,8 +39,4 @@ nodig over de games en die moeten ervoor zorgen dat je aandacht ernaar getrokken
 - Chabot kleding verkopen
 - Praxis kassa en tuin medewerker
 
-8. Netwerken
-
 [Mijn portfolio ](https://103449.stu.sd-lab.nl/portfolio/HTML/menu.html)
-
-10. Aanbevelingen
