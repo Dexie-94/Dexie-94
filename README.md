@@ -18,6 +18,7 @@ Ik zoek een Digital Agency om mijzelf verder te ontwikkelen.
 ## Mijn eerste project
 
 [Museum de pixel](https://103449.stu.sd-lab.nl/portfolio/museum%20de%20pixel%20destiny/index.html)
+
 Dit was mijn alle eerste samenwerking's project binnen beroeps met een goed team waar ik wat van kon leren.
 Elk teamlid had zijn eigen speel en werkte aan zijn eigen kant.
 Dit project was gemaakt met HTML, CSS en JS.
